@@ -1,0 +1,59 @@
+{
+  "name": "IES Virgen de Villadiego",
+  "short_name": "Portal Villadiego",
+  "description": "Portal unificado de herramientas, planes de centro, gestión docente y recursos digitales interactivos.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0b0f19",
+  "theme_color": "#0b0f19",
+  "orientation": "any",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "shortcuts": [
+    {
+      "name": "Cosas de Profes",
+      "url": "https://sites.google.com/iesvilladiego.com/cosasdeprofes2526/inicio",
+      "description": "Acceso rápido a Cosas de Profes"
+    },
+    {
+      "name": "Gestión de Permisos",
+      "url": "https://angelmicelti.github.io/AppGestionPermisosP27V2/",
+      "description": "Acceso rápido a gestión de permisos"
+    }
+  ]
+}
