@@ -10,7 +10,9 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="Portal IES">
-    <link rel="apple-touch-icon" href="icon.svg">
+    
+    <!-- Icono específico para dispositivos iOS (Apple Touch Icon en formato PNG) -->
+    <link rel="apple-touch-icon" href="icon-192.png">
     
     <!-- Enlace al Manifiesto de la PWA -->
     <link rel="manifest" href="manifest.json">
@@ -870,31 +872,20 @@
         const installBtn = document.getElementById('installBtn');
 
         window.addEventListener('beforeinstallprompt', (e) => {
-            // Evita que Chrome muestre su banner por defecto
             e.preventDefault();
-            // Guarda el evento para dispararlo luego
             deferredPrompt = e;
-            // Muestra nuestro contenedor de instalación con transiciones fluidas
             installContainer.style.display = 'flex';
         });
 
         installBtn.addEventListener('click', async () => {
             if (!deferredPrompt) return;
-            
-            // Muestra el prompt de instalación nativo
             deferredPrompt.prompt();
-            
-            // Espera la elección del usuario
             const { outcome } = await deferredPrompt.userChoice;
             console.log(`Elección de instalación del usuario: ${outcome}`);
-            
-            // Limpiamos la variable
             deferredPrompt = null;
-            // Ocultamos el botón
             installContainer.style.display = 'none';
         });
 
-        // Ocultar si ya se ha instalado la app
         window.addEventListener('appinstalled', (evt) => {
             console.log('¡La aplicación de IES Virgen de Villadiego ha sido instalada con éxito!');
             installContainer.style.display = 'none';
@@ -914,11 +905,8 @@
 
         window.addEventListener('online', updateOnlineStatus);
         window.addEventListener('offline', updateOnlineStatus);
-        
-        // Ejecución inicial de comprobación de conexión
         updateOnlineStatus();
 
-        // Función para mostrar Toast de información
         function showToast(message) {
             const toast = document.getElementById('pwaToast');
             if (message) {
