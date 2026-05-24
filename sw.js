@@ -1,5 +1,5 @@
 // Nombre de la versión del almacenamiento en caché de la PWA
-const CACHE_NAME = 'villadiego-portal-v1';
+const CACHE_NAME = 'villadiego-portal-v2';
 
 // Recursos críticos a almacenar para el funcionamiento offline (incluidos los nuevos iconos PNG)
 const ASSETS_TO_CACHE = [
